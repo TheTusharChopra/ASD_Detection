@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/tusharchopra/Downloads/AIML/ASD_ADHD_Detection",
+      "program": "/Users/tusharchopra/Downloads/AIML/ASD_ADHD_Detection/build/Debug/outDebug"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+======================================================================
+ASD/ADHD Detection - Model Evaluation
+======================================================================
+
+📂 Loading data...
+  Test set: 11 samples
+
+📦 Found 4 models to evaluate
+
+
+======================================================================
+Evaluating: Random Forest
+======================================================================
+
+📊 Performance Metrics:
+  Accuracy:  1.0000 (100.00%)
+  Precision: 1.0000
+  Recall:    1.0000
+  F1-Score:  1.0000
+  ROC-AUC:   1.0000
+
+📋 Classification Report:
+              precision    recall  f1-score   support
+
+   Non-Autism      1.00       1.00       1.00        5
+        Autism      1.00       1.00       1.00        6
+
+     accuracy                          1.00        11
+    macro avg      1.00       1.00       1.00        11
+ weighted avg      1.00       1.00       1.00        11
+
+🔢 Confusion Matrix:
+                Predicted
+              Non-Aut  Autism
+Actual Non-Aut      5      0
+       Autism       0      6
+
+💾 Confusion matrix saved to: results/evaluation/confusion_matrix_rf.png
+💾 ROC curve saved to: results/evaluation/roc_curve_rf.png
+
+======================================================================
+Evaluating: SVM
+======================================================================
+
+📊 Performance Metrics:
+  Accuracy:  0.8182 (81.82%)
+  Precision: 0.7500
+  Recall:    1.0000
+  F1-Score:  0.8571
+  ROC-AUC:   0.9333
+
+📋 Classification Report:
+              precision    recall  f1-score   support
+
+   Non-Autism      1.00       0.60       0.75        5
+        Autism      0.75       1.00       0.86        6
+
+     accuracy                          0.82        11
+    macro avg      0.88       0.80       0.80        11
+ weighted avg      0.86       0.82       0.81        11
+
+🔢 Confusion Matrix:
+                Predicted
+              Non-Aut  Autism
+Actual Non-Aut      3      2
+       Autism       0      6
+
+💾 Confusion matrix saved to: results/evaluation/confusion_matrix_svm.png
+💾 ROC curve saved to: results/evaluation/roc_curve_svm.png
+
+======================================================================
+Evaluating: Naive Bayes
+======================================================================
+
+📊 Performance Metrics:
+  Accuracy:  0.9091 (90.91%)
+  Precision: 1.0000
+  Recall:    0.8333
+  F1-Score:  0.9091
+  ROC-AUC:   1.0000
+
+📋 Classification Report:
+              precision    recall  f1-score   support
+
+   Non-Autism      0.83       1.00       0.91        5
+        Autism      1.00       0.83       0.91        6
+
+     accuracy                          0.91        11
+    macro avg      0.92       0.92       0.91        11
+ weighted avg      0.92       0.91       0.91        11
+
+🔢 Confusion Matrix:
+                Predicted
+              Non-Aut  Autism
+Actual Non-Aut      5      0
+       Autism       1      5
+
+💾 Confusion matrix saved to: results/evaluation/confusion_matrix_nb.png
+💾 ROC curve saved to: results/evaluation/roc_curve_nb.png
+
+======================================================================
+Evaluating: MLP (Neural Network)
+======================================================================
+
+📊 Performance Metrics:
+  Accuracy:  1.0000 (100.00%)
+  Precision: 1.0000
+  Recall:    1.0000
+  F1-Score:  1.0000
+  ROC-AUC:   1.0000
+
+📋 Classification Report:
+              precision    recall  f1-score   support
+
+   Non-Autism      1.00       1.00       1.00        5
+        Autism      1.00       1.00       1.00        6
+
+     accuracy                          1.00        11
+    macro avg      1.00       1.00       1.00        11
+ weighted avg      1.00       1.00       1.00        11
+
+🔢 Confusion Matrix:
+                Predicted
+              Non-Aut  Autism
+Actual Non-Aut      5      0
+       Autism       0      6
+
+💾 Confusion matrix saved to: results/evaluation/confusion_matrix_ann.png
+💾 ROC curve saved to: results/evaluation/roc_curve_ann.png
+
+======================================================================
+📊 Evaluation Summary
+======================================================================
+
+Model                     Accuracy     Precision    Recall       F1-Score     ROC-AUC     
+-------------------------------------------------------------------------------------
+Random Forest             1.0000       1.0000       1.0000       1.0000       1.0000      
+SVM                       0.8182       0.7500       1.0000       0.8571       0.9333      
+Naive Bayes               0.9091       1.0000       0.8333       0.9091       1.0000      
+MLP (Neural Network)      1.0000       1.0000       1.0000       1.0000       1.0000      
+-------------------------------------------------------------------------------------
+
+🏆 Best Model: Random Forest
+   Accuracy: 1.0000 (100.00%)
+   F1-Score: 1.0000
+   ROC-AUC:  1.0000
+
+💾 Results saved to: results/evaluation/evaluation_results.json
